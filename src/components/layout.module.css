@@ -1,0 +1,41 @@
+.container {
+    margin: auto;
+    max-width: 700px;
+    font-family: sans-serif;
+   
+  }
+
+  /* Navbar.css */
+.navbar {
+    display: flex;
+    background-color: white;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .navItem {
+    padding: 15px;
+    color: #2d2d2d;
+    text-decoration: none;
+  }
+  
+  .navItem:hover {
+    background-color: #f0f0f0;
+  }
+  
+  .navItem:active {
+    background-color: #ddd;
+  }
+
+  .headerImage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+  }
