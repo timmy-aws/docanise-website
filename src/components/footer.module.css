@@ -1,8 +1,17 @@
 .footer {
-    position: fixed;
+    position: relative;
     bottom: 0;
     width: 100%;
     background-color: #f7f7f7;
     display: flex;
     justify-content: center;
+    font-family: sans-serif;
+    padding-bottom: 20px;
 }
+
+.navItem {
+    padding: 15px;
+    color: #2d2d2d;
+    text-decoration: none;
+    font-size: 10px;
+  }

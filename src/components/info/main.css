@@ -1,0 +1,40 @@
+@media (width >= 1250px) {
+    .main-info-wrapper {
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 100px
+    
+    }
+  }
+
+.main-info-wrapper {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+ 
+
+}
+
+.main-info-header {
+
+    text-align: center;
+    padding: 10px; /* Adjust the padding for smaller screens */
+}
+
+.main-info-body {
+
+    padding: 10px; /* Adjust the padding for smaller screens */
+    
+}
+
+.feature-item {
+
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: left;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }

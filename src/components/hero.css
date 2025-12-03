@@ -1,0 +1,54 @@
+.hero-section {
+    background-color: #336381; /* Blue background color */
+    color: #fff; /* White text color */
+    text-align: center;
+    padding: 40px 20px; /* Adjust the padding for smaller screens */
+}
+
+
+
+h1 {
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 1.1em;
+    text-decoration: none;
+    background-color: #fff; /* White button background */
+    color: #336381; /* Blue button text color */
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #2980b9; /* Darker blue on hover */
+    color: #fff; /* White text on hover */
+}
+
+/* Media Query for Larger Screens */
+@media screen and (min-width: 768px) {
+    .hero-section {
+        padding: 100px 20px; /* Adjust the padding for larger screens */
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 3em;
+    }
+
+    p {
+        font-size: 1.3em;
+    }
+
+    .cta-button {
+        font-size: 1.3em;
+    }
+}

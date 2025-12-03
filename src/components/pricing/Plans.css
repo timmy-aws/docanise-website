@@ -1,0 +1,147 @@
+/* Announcement Section */
+.pricing-page .announcement {
+    background-color: #eef2f5;
+    border: 1px solid #336381;
+    color: #336381;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.pricing-page .announcement p {
+    margin: 0;
+    font-size: 1.1em;
+}
+
+/* General Styles */
+body {
+    background-color: #fff;
+    color: #333;
+}
+
+.pricing-page {
+    padding: 20px;
+}
+
+.pricing-page-header {
+    color: #336381;
+}
+
+.pricing-page h2, .pricing-page h3 {
+    color: #333;
+}
+
+.pricing-page p, .pricing-page ul, .pricing-page li {
+    margin: 0;
+    padding: 0;
+}
+
+.pricing-page ul {
+    list-style-type: none;
+}
+
+.pricing-page ul li {
+    margin-bottom: 10px;
+}
+
+/* Plans Section */
+.pricing-page .plans-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+/* Plan Category */
+.pricing-page .plan-category {
+    width: 100%;
+    max-width: 600px;
+    border: 1px solid #ccc;
+    background-color: #f8f8f8;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.pricing-page .plan-category h2 {
+    border-bottom: 2px solid #336381;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* Plan Details */
+.pricing-page .plan-details {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+/* Plan Card */
+.pricing-page .plan-card {
+    width: 100%;
+    max-width: 250px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    flex-grow: 1;
+    margin: 10px;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.pricing-page .plan-card:hover {
+    background-color: #e0e0e0;
+    border-color: #336381;
+}
+
+.pricing-page .plan-card h3 {
+    color: #336381;
+}
+
+.pricing-page .plan-card p {
+    color: #333;
+}
+
+/* Plan Item */
+.plan-item {
+    border: 1px solid #336381;
+    background-color: #eef2f5;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+.plan-item-title {
+    font-size: 1.2em; /* Larger font size for the title */
+    font-weight: bold;
+    color: #336381;
+    margin-top: 5px;
+    margin-bottom: 5px
+}
+
+.plan-item-detail {
+    font-size: 1em; /* Smaller font size for the detail */
+    color: #333;
+}
+
+.pricing-page .free-trial {
+    color: #ff6600; /* Add a distinct color to highlight the trial */
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+@media (min-width: 768px) {
+    .pricing-page .plan-category {
+        width: 45%;
+        margin-bottom: 0;
+    }
+
+    .pricing-page .plan-card {
+        width: 45%;
+        margin-bottom: 0;
+    }
+}

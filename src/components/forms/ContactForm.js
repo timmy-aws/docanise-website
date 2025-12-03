@@ -1,9 +1,8 @@
-import React, { useState, useEffect, useRef } from 'react'
+import React, { useState, useRef } from 'react'
 import { Formik, Form, Field, ErrorMessage } from 'formik'
 import * as Yup from "yup"
 import axios from 'axios'
 import ReCAPTCHA from "react-google-recaptcha";
-import { navigate } from 'gatsby';
 import './contactForm.css'
 
 const SignupSchema = Yup.object().shape({
@@ -27,7 +26,7 @@ const SignupSchema = Yup.object().shape({
 
      const captchaRef = useRef(null)
      
-     console.log('successfulSend ' + successfulSend)
+    //  console.log('successfulSend ' + successfulSend)
      
      //Redirect on successful submit
     //  useEffect(() => {
@@ -159,9 +158,9 @@ const SignupSchema = Yup.object().shape({
            theme='light'
            tabindex={2}
   />
-           {captchaTokenReceived? <button type="submit" className="button" >
+           {captchaTokenReceived? <button type="submit" className="submit-button-enabled" >
              Submit
-           </button> : <button type="submit" className="btn btn-primary" disabled>
+           </button> : <button type="submit" className="submit-button" disabled>
              Submit
            </button>}
            
@@ -170,7 +169,7 @@ const SignupSchema = Yup.object().shape({
        
      </Formik>
      <div>
-         {successfulSend ? "Thanks for sending. We'll be in touch" : null}
+         {successfulSend ? "Thanks for contacting us. We'll get back to you soon" : null}
      </div>
    </div>
  )

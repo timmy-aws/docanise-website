@@ -1,0 +1,62 @@
+/* src/components/HowItWorks.css */
+
+.how-it-works-section {
+    background-color: #336381; /* Blue background color */
+    color: #fff; /* White text color */
+    padding: 50px 20px;
+    text-align: center;
+  }
+  
+  .how-it-works-content {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  h2 {
+    font-size: 2em;
+    margin-bottom: 30px;
+  }
+  .steps{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    
+  }
+  
+  .step {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+  }
+  
+  .step-box {
+    background-color: #ecf0f1; /* Light grey/white box color */
+    padding: 20px;
+    border-radius: 8px;
+    text-align: left;
+    width: 300px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  }
+  
+  .step-box>h3 {
+    color: #336381; /* Blue color for step titles */
+  }
+  
+  .step-box>p {
+    line-height: 1.6;
+    color: #336381;
+  }
+  
+  /* Media Query for Responsive Design */
+  @media (max-width: 767px) {
+    .steps {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .step-box {
+      width: 100%;
+      margin-bottom: 20px;
+    }
+  }

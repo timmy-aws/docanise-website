@@ -1,0 +1,20 @@
+.introduction-section {
+    background-color: #f8f8f8;
+    padding: 50px 20px;
+    text-align: center;
+  }
+  
+  .introduction-content {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .introduction-content>h2 {
+    color: #333;
+  }
+  
+  .introduction-content>p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }

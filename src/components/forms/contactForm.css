@@ -25,3 +25,35 @@
     width: 100%;
     padding: 8px;
   }
+
+    .submit-button {
+  display: inline-block;
+  background-color: gray;
+  color: #fff;
+  padding: 12px 24px;
+  font-weight: bold;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+/* .submit-button:hover {
+  background-color: #e6e6e6;
+  cursor: pointer;
+} */
+
+  .submit-button-enabled {
+  display: inline-block;
+  background-color: #fff;
+  color: #336381;
+  padding: 12px 24px;
+  font-weight: bold;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.submit-button-enabled:hover {
+  background-color: #e6e6e6;
+  cursor: pointer;
+}

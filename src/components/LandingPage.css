@@ -1,0 +1,170 @@
+.landing-content {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Hero */
+.hero-section {
+  background-color: #336381;
+  color: #fff;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero-inner h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.hero-inner p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta-button {
+  display: inline-block;
+  background-color: #fff;
+  color: #336381;
+  padding: 12px 24px;
+  font-weight: bold;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.cta-button:hover {
+  background-color: #e6e6e6;
+}
+
+/* Features */
+.features-section {
+  padding: 60px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.features-section h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #2d2d2d
+}
+
+.features-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.feature-box {
+  background: #fff;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  width: 280px;
+  text-align: left;
+}
+
+.feature-box h3 {
+  color: #336381;
+  font-size: 1.2rem;
+  margin-top: 0;
+}
+
+.feature-box p {
+  font-size: 0.95rem;
+}
+
+/* CTA */
+.bottom-cta {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #336381
+}
+
+.bottom-cta h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  color: #fff
+}
+
+.bottom-cta p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  color: #fff
+}
+
+.extra-features {
+  margin: 3rem auto;
+  max-width: 1000px;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.extra-features h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #2d2d2d;
+}
+
+.extra-features-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.extra-feature-box {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.extra-feature-box h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.75rem;
+  color: #2d2d2d;
+}
+
+.extra-feature-box p {
+  font-size: 1rem;
+  color: #2d2d2d;
+}
+
+/* Responsive layout */
+@media (min-width: 640px) {
+  .extra-features-grid {
+    grid-template-columns: 1fr 1fr ;
+  }
+}
+
+@media (min-width: 1024px) {
+  .extra-features-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+/* Prevent horizontal overflow on small screens */
+.landing-content {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Ensure all sections fit nicely */
+.landing-content section {
+  max-width: 100%;
+  box-sizing: border-box;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* Fix grid items from overflowing */
+.features-grid,
+.extra-features-grid {
+  width: 100%;
+  margin: 0 auto;
+}

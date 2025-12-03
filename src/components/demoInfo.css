@@ -1,0 +1,9 @@
+.demoInfoSection {
+    display: flex;
+        align-items: center;
+      justify-content: center;
+      background-color: #336381; /* Blue background color */
+      color: #fff; /* White text color */
+        
+    /*   max width Does nothing. Container from bootsrap controlling width */
+    }
